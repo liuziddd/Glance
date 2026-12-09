@@ -13,3 +13,6 @@ tools/
 *.jpg
 *.jpeg
 !assets/*.jpg
+
+# DeepSeek Harness 本地记忆与工具文件
+.memory-book/
